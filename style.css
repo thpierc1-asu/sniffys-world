@@ -242,6 +242,10 @@ h4 {
     flex-direction: row-reverse;
 }
 
+.evil-side-section {
+    align-items: flex-start;
+}
+
 .post-date {
     color: var(--accent);
     font-size: 0.9rem;
@@ -287,7 +291,8 @@ figcaption {
 .video-section video {
     display: block;
     width: 100%;
-    max-width: 800px;
+    max-width: 300px;
+    height: auto;
     margin: 20px auto;
     border-radius: 10px;
     background-color: black;
@@ -556,6 +561,10 @@ footer a {
     .feature-section,
     .reverse-feature {
         flex-direction: column;
+        align-items: stretch;
+    }
+
+    .evil-side-section {
         align-items: stretch;
     }
 
